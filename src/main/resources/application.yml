@@ -125,7 +125,7 @@ dharani:
 
   # How many requests run at the same time.
   # Higher = faster, but the portal may slow down or block you. Keep it moderate (5 to 10).
-  concurrency: 10
+  concurrency: 20
 
   # Folder where result files are saved. "." = the folder you start the app from.
   output-dir: "."
